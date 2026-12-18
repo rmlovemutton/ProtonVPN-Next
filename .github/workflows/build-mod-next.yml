@@ -48,7 +48,7 @@ jobs:
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-        run: ./gradlew assembleProductionGooglePlayStoreDebug assembleProductionGooglePlayStoreRelease
+        run: ./gradlew assembleProductionVanillaOpenSourceDebug
 
       # Step 6: Check for signing secrets
       - name: Check for signing secrets
@@ -224,8 +224,7 @@ jobs:
             
             *Automated build by GitHub Actions*
           artifacts: |
-            app/build/outputs/apk/productionGooglePlayStore/release/*.apk
-            app/build/outputs/apk/productionGooglePlayStore/debug/*.apk
+        app/build/outputs/apk/productionVanillaOpenSource/debug/*.apk
           prerelease: true
           allowUpdates: true
           replacesArtifacts: true
