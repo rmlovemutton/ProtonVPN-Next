@@ -223,8 +223,7 @@ jobs:
             ${{ steps.changelog.outputs.changelog_md }}
             
             *Automated build by GitHub Actions*
-          artifacts: |
-        app/build/outputs/apk/productionVanillaOpenSource/debug/*.apk
+          artifacts: app/build/outputs/apk/productionVanillaOpenSource/debug/*.apk
           prerelease: true
           allowUpdates: true
           replacesArtifacts: true
